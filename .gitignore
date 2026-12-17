@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+/inlay_front/
+/inlay_month/
+/inlay_week/
+/inlay_practice/
+/*.pdf
